@@ -1,0 +1,65 @@
+{
+  "kind": "collectionType",
+  "collectionName": "blog_schemas",
+  "info": {
+    "singularName": "blog-schema",
+    "pluralName": "blog-schemas",
+    "displayName": "Blog-Schema"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "fieldbased1": {
+      "type": "string"
+    },
+    "Heading": {
+      "type": "text"
+    },
+    "description": {
+      "type": "text"
+    },
+    "author": {
+      "type": "string"
+    },
+    "postdate": {
+      "type": "date"
+    },
+    "read": {
+      "type": "integer"
+    },
+    "authordescription": {
+      "type": "text"
+    },
+    "authorinfo": {
+      "type": "enumeration",
+      "enum": [
+        "year",
+        "branch"
+      ]
+    },
+    "blogheaderimg": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "likes": {
+      "type": "integer"
+    },
+    "content": {
+      "type": "richtext"
+    },
+    "fieldbased2": {
+      "type": "string"
+    },
+    "fieldbased3": {
+      "type": "string"
+    }
+  }
+}
